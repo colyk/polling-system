@@ -1,3 +1,5 @@
+
+
 # polling-system
 
 ## How to run project
@@ -15,7 +17,7 @@ pip install Flask-API
 python polling_api.py
 ```
 
-Now head over to http://127.0.0.1:5000/
+Now head over to http://127.0.0.1:5000/getActivePolls/ to list active polls
 
 ## Polling system API
 
@@ -27,5 +29,3 @@ Now head over to http://127.0.0.1:5000/
 ## License
 
 Polling system is available under the MIT license.
-
-
